@@ -26,7 +26,6 @@ portafolio-carlos/
     │   └── tiktok/             ← aquí van tus videos de @soy_jaca
     └── img/
         ├── carlos.webp         ← tu foto de portada
-        ├── perfil/             ← tus fotos de la sección ¿Quién soy?
         ├── clientes/           ← logos de clientes
         └── proyectos/          ← mockups y portadas de videos
 ```
